@@ -1,8 +1,16 @@
+import { useState } from 'react';
+
 import logo from '../assets/shared/logo.svg';
 
 const Navbar = () => {
+  const [isOpen, setIsOpen] = useState(false)
+
+  const handleMenuClick = () => {
+    console.log('clicked')
+  }
+
   return (
-    <header class='primary-header flex'>
+    <header className='primary-header flex'>
       <div>
         <img src={logo} alt='space tourism logo' className='logo' />
       </div>
@@ -10,17 +18,18 @@ const Navbar = () => {
         className='mobile-nav-toggle'
         aria-controls='primary-navigation'
         aria-expanded='false'
+        onClick={handleMenuClick}
       >
         <span className='sr-only'>Menu</span>
       </button>
       <nav>
         <ul
-          class='primary-navigation underline-indicators flex'
+          className='primary-navigation underline-indicators flex'
           id='primary-navigation'
         >
-          <li class='active'>
+          <li className='active'>
             <a
-              class='ff-sans-cond uppercase text-white letter-spacing-2'
+              className='ff-sans-cond uppercase text-white letter-spacing-2'
               href='index.html'
             >
               <span>00</span>Home
@@ -28,7 +37,7 @@ const Navbar = () => {
           </li>
           <li>
             <a
-              class='ff-sans-cond uppercase text-white letter-spacing-2'
+              className='ff-sans-cond uppercase text-white letter-spacing-2'
               href='destination.html'
             >
               <span>01</span>Destination
@@ -36,7 +45,7 @@ const Navbar = () => {
           </li>
           <li>
             <a
-              class='ff-sans-cond uppercase text-white letter-spacing-2'
+              className='ff-sans-cond uppercase text-white letter-spacing-2'
               href='crew.html'
             >
               <span>02</span>Crew
@@ -44,7 +53,7 @@ const Navbar = () => {
           </li>
           <li>
             <a
-              class='ff-sans-cond uppercase text-white letter-spacing-2'
+              className='ff-sans-cond uppercase text-white letter-spacing-2'
               href='technology.html'
             >
               <span>03</span>Technology

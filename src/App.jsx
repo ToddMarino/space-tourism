@@ -18,7 +18,7 @@ function App() {
             </p>
           </div>
         <div>
-          <a href="#" class="large-button uppercase ff-serif  text-dark bg-white">Explore</a>
+          <a href="#" className="large-button uppercase ff-serif  text-dark bg-white">Explore</a>
         </div>
         </div>
 
